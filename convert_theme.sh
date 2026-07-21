@@ -1,0 +1,35 @@
+#!/bin/bash
+find src/components -type f -name "*.tsx" -exec sed -i \
+  -e 's|bg-white/70|bg-transparent|g' \
+  -e 's|bg-white/60|bg-transparent|g' \
+  -e 's|bg-white/50|bg-transparent|g' \
+  -e 's|bg-slate-50/60|bg-transparent|g' \
+  -e 's|bg-slate-50/80|bg-transparent|g' \
+  -e 's|bg-white/90|bg-slate-900/50|g' \
+  -e 's|bg-white/95|bg-slate-900/90|g' \
+  -e 's|bg-white|bg-slate-900/50 backdrop-blur-md|g' \
+  -e 's|bg-slate-50|bg-slate-800/40 backdrop-blur-md|g' \
+  -e 's|text-gray-900|text-white|g' \
+  -e 's|text-gray-800|text-slate-100|g' \
+  -e 's|text-slate-900|text-white|g' \
+  -e 's|text-gray-700|text-slate-200|g' \
+  -e 's|text-gray-600|text-slate-300|g' \
+  -e 's|text-slate-600|text-slate-300|g' \
+  -e 's|text-gray-500|text-slate-400|g' \
+  -e 's|text-slate-500|text-slate-400|g' \
+  -e 's|border-gray-100|border-white/10|g' \
+  -e 's|border-slate-200|border-white/10|g' \
+  -e 's|border-slate-900|border-white/10|g' \
+  -e 's|bg-blue-50|bg-blue-500/10|g' \
+  -e 's|bg-indigo-50|bg-indigo-500/10|g' \
+  -e 's|text-blue-600|text-blue-400|g' \
+  -e 's|text-blue-700|text-blue-300|g' \
+  -e 's|text-indigo-600|text-indigo-400|g' \
+  -e 's|from-blue-50|from-blue-900/40|g' \
+  -e 's|to-indigo-50|to-indigo-900/40|g' \
+  -e 's|bg-blue-100|bg-blue-900/30|g' \
+  -e 's|bg-purple-100|bg-purple-900/30|g' \
+  -e 's|hover:bg-blue-50|hover:bg-blue-500/20|g' \
+  -e 's|hover:border-blue-200|hover:border-blue-500/50|g' \
+  -e 's|hover:border-blue-100|hover:border-blue-500/30|g' \
+  {} +
